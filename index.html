@@ -99,7 +99,7 @@
         .bio-short { font-family: var(--serif); font-size: clamp(20px, 2.6vw, 24px); line-height: 1.6; color: var(--charcoal); margin-bottom: 20px; text-wrap: pretty; }
         .bio-accent-image img { object-position: center 20%; }
         .bio-inline-image { margin: 36px 0; border-radius: 8px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08); aspect-ratio: 3 / 2; }
-        .bio-inline-image img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 35%; }
+        .bio-inline-image img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 15%; }
         .bio-accent-image { border-radius: 8px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08); aspect-ratio: 4 / 5; }
         .bio-accent-image img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center top; }
 
@@ -217,7 +217,7 @@
       "@type": "Person",
       "name": "Scarlett Trillia",
       "url": "https://scarlett-trillia.com/",
-      "image": "https://scarlett-trillia.com/scarlett-portrait.jpg",
+      "image": "https://scarlett-trillia.com/scarlett-bio.jpg",
       "email": "mailto:scarlettslist@gmail.com",
       "sameAs": [
         "https://www.linkedin.com/in/scarlettslist/"
@@ -290,11 +290,11 @@
 
             <div class="bio-feature">
                 <div class="bio-accent-image">
-                    <img src="scarlett-portrait.jpg" alt="Portrait of Scarlett Trillia smiling beside a lake" width="1200" height="1598">
+                    <img src="scarlett-bio.jpg" alt="Portrait of Scarlett Trillia" width="1351" height="1800">
                 </div>
                 <div class="bio-feature-text">
                     <p class="bio-short">I was introduced to yoga as a teenager, and it became a lifelong calling. I have since spent over a decade in formal Vedic study and nearly twenty years building and leading businesses. As a two-time cancer survivor, I know what it is to carry a company and a body through hard seasons at the same time. That understanding is what I bring to every client.</p>
-                    <button class="read-more-toggle" id="bioToggle">More About Scarlett</button>
+                    <button class="read-more-toggle" id="bioToggle" aria-expanded="false" aria-controls="fullBio">More About Scarlett</button>
                 </div>
             </div>
 
@@ -307,7 +307,7 @@
                     My path has been shaped as much by life as by study. I am a two-time cancer survivor, and I have spent nearly twenty years of my career building and leading businesses. I know what it is to carry a company and a body through hard seasons at the same time. That understanding, alongside my in-depth, applied study of the Vedas, is what I bring to every client.
                 </p>
 
-                <div class="bio-inline-image"><img src="scarlett-lake.jpg" alt="Scarlett Trillia resting beside a lake" loading="lazy" width="1400" height="1750"></div>
+                <div class="bio-inline-image"><img src="scarlett-red.jpg" alt="Scarlett Trillia smiling, leaning against a brick wall" loading="lazy" width="1351" height="1800"></div>
 
                 <h3 class="bio-section-title">The Vedic Arts & Sciences</h3>
                 <p class="bio-detail">
@@ -397,18 +397,6 @@
             <div class="testimonials-list">
 
                 <div class="testimonial-item">
-                    <p class="testimonial-quote">"She draws from Ayurveda, yoga, and Jyotish not as separate modalities, but as a coherent way of sensing what needs to be healed."</p>
-                    <p class="testimonial-attribution">Krisha, Costa Rica</p>
-                    <details>
-                        <summary></summary>
-                        <p class="testimonial-full">
-                            I've worked with Scarlett on and off for five years through major health challenges, life transitions, and seasons of significant change. What sets her apart is how integrated and embodied her wisdom in the Vedic arts is. She draws from Ayurveda, yoga, and Jyotish not as separate modalities but as a coherent way of sensing and seeing what needs to be healed, and she applies them with precision and calm. She has provided me with tangible remedies that translate easily into daily life that have truly worked for me. I've found genuine relief through working with her. Physically, emotionally, spiritually, and in terms of understanding the longer arc of what I was moving through. She is a talented, intuitive practitioner and one I'll keep returning to.
-                        </p>
-                    </details>
-                    <div class="testimonial-divider"></div>
-                </div>
-
-                <div class="testimonial-item">
                     <p class="testimonial-quote">"The clarity I received gave me the fortitude to make healthy changes in my life that I felt immediately."</p>
                     <p class="testimonial-attribution">Zavi, Oregon</p>
                     <details>
@@ -427,6 +415,18 @@
                         <summary></summary>
                         <p class="testimonial-full">
                             I met Scarlett at a shared workspace in London and we became fast friends — almost inevitably, given our mutual obsession with yoga. What struck me early on, and has only deepened since, is the sheer breadth and sincerity of her knowledge. In my years of teaching in London I've encountered a lot of practitioners, but rarely someone with such an authentic grounding in the Vedic tradition — not just the poses themselves, but their origins, symbolism, and spiritual intent. She holds that knowledge lightly and generously, which is what makes it so alive in a room. Combined with real teaching experience and a gift for making the profound feel accessible, she is the real thing. I recommend her without reservation.
+                        </p>
+                    </details>
+                    <div class="testimonial-divider"></div>
+                </div>
+
+                <div class="testimonial-item">
+                    <p class="testimonial-quote">"She draws from Ayurveda, yoga, and Jyotish not as separate modalities, but as a coherent way of sensing what needs to be healed."</p>
+                    <p class="testimonial-attribution">Krisha, Costa Rica</p>
+                    <details>
+                        <summary></summary>
+                        <p class="testimonial-full">
+                            I've worked with Scarlett on and off for five years through major health challenges, life transitions, and seasons of significant change. What sets her apart is how integrated and embodied her wisdom in the Vedic arts is. She draws from Ayurveda, yoga, and Jyotish not as separate modalities but as a coherent way of sensing and seeing what needs to be healed, and she applies them with precision and calm. She has provided me with tangible remedies that translate easily into daily life that have truly worked for me. I've found genuine relief through working with her. Physically, emotionally, spiritually, and in terms of understanding the longer arc of what I was moving through. She is a talented, intuitive practitioner and one I'll keep returning to.
                         </p>
                     </details>
                     <div class="testimonial-divider"></div>
@@ -454,7 +454,6 @@
             <a href="https://www.linkedin.com/in/scarlettslist/" class="simple-link" target="_blank" rel="noopener">LinkedIn</a>
             <a href="mailto:scarlettslist@gmail.com" class="simple-link">Email</a>
             <a href="https://substack.com/@scarlettssatsang" class="simple-link" target="_blank" rel="noopener">Substack</a>
-            <a href="https://tally.so/r/q4Wgx7" class="simple-link" target="_blank" rel="noopener">Teacher Training Waitlist</a>
         </nav>
 
         <footer>
@@ -492,6 +491,7 @@
                 const fullBio = document.getElementById('fullBio');
                 fullBio.classList.toggle('expanded');
                 this.classList.toggle('active');
+                this.setAttribute('aria-expanded', fullBio.classList.contains('expanded') ? 'true' : 'false');
                 this.textContent = fullBio.classList.contains('expanded') ? 'Show Less' : 'More About Scarlett';
             });
         });
