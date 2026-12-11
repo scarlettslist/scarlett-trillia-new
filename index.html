@@ -147,8 +147,10 @@
         .pillar-name { font-family: var(--serif); font-size: 32px; font-weight: 600; color: var(--terracotta); margin-bottom: 14px; line-height: 1.1; }
         .pillar-text { font-family: var(--sans); font-size: 15px; line-height: 1.7; color: rgba(44, 44, 44, 0.75); }
 
-        .pillars-includes { list-style: none; max-width: 760px; margin: 48px auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 48px; }
-        .pillars-includes li { font-family: var(--sans); font-size: 15px; line-height: 1.6; color: rgba(44, 44, 44, 0.8); padding-left: 16px; position: relative; }
+        .pillars-includes { list-style: none; max-width: 760px; margin: 48px auto 0; columns: 2; column-gap: 48px; }
+        .pillars-includes li { font-family: var(--sans); font-size: 15px; line-height: 1.6; color: rgba(44, 44, 44, 0.8); padding-left: 10px; position: relative; break-inside: avoid; margin-bottom: 14px; }
+        .pillars-includes li:nth-child(3) { break-after: column; }
+        .pillars-includes li:nth-child(3), .pillars-includes li:last-child { margin-bottom: 0; }
         .pillars-includes li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 4px; height: 4px; border-radius: 50%; background: var(--terracotta); }
 
         .pillars-cta { text-align: center; margin-top: 56px; }
@@ -200,7 +202,8 @@
         @media (max-width: 900px) {
             .pillars-grid { grid-template-columns: 1fr; }
             .pillar + .pillar { border-left: none; border-top: 1px solid rgba(122, 155, 126, 0.3); }
-            .pillars-includes { grid-template-columns: 1fr; }
+            .pillars-includes { columns: 1; }
+            .pillars-includes li:nth-child(3) { break-after: auto; margin-bottom: 14px; }
         }
 
         @media (max-width: 768px) {
