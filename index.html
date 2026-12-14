@@ -43,12 +43,24 @@
         a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 4px; border-radius: 4px; }
 
         /* Header Venn Diagram */
-        header { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 120px; animation: fadeInUp 1s ease-out 0.5s backwards; }
+        header { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 48px; animation: fadeInUp 1s ease-out 0.5s backwards; }
         .venn-logo { width: 120px; height: 60px; position: relative; margin-bottom: 24px; opacity: 0; animation: fadeIn 1s ease-out 0.3s forwards; }
         .venn-logo svg { width: 100%; height: 100%; }
         .venn-circle-svg { fill: none; stroke-width: 2.5; }
         .circle-left-svg { stroke: var(--charcoal); animation: drawCircle 1.5s ease-out 0.5s forwards; }
         .circle-right-svg { stroke: var(--terracotta); animation: drawCircle 1.5s ease-out 0.8s forwards; }
+
+        .pillars-mark { width: 140px; margin: 0 auto 80px; }
+        .pillars-mark svg { display: block; width: 100%; height: auto; overflow: visible; }
+        .pm-circle { fill: none; stroke-width: 1.5; stroke-dasharray: 252; animation: drawCircleLg 1.8s ease-out both; }
+        .pm-spirit { stroke: var(--terracotta); animation-delay: 0.9s; }
+        .pm-body { stroke: var(--sage); animation-delay: 1.2s; }
+        .pm-mind { stroke: var(--charcoal); animation-delay: 1.5s; }
+
+        @keyframes drawCircleLg {
+            from { stroke-dashoffset: 252; }
+            to { stroke-dashoffset: 0; }
+        }
 
         @keyframes drawCircle {
             from { stroke-dasharray: 200; stroke-dashoffset: 200; }
@@ -104,6 +116,8 @@
         .proof-item + .proof-item { border-left: 1px solid rgba(44, 44, 44, 0.12); }
         .proof-title { font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--charcoal); margin-bottom: 8px; line-height: 1.2; }
         .proof-text { font-family: var(--sans); font-size: 15px; line-height: 1.7; color: rgba(44, 44, 44, 0.7); text-wrap: pretty; }
+        .about-title { font-family: var(--serif); font-size: clamp(32px, 4.5vw, 46px); font-weight: 600; line-height: 1.1; color: var(--charcoal); margin: 96px auto 0; text-align: center; }
+        .about-title + .proof-strip { margin-top: 40px; }
         .bio-feature { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: center; max-width: 980px; margin: 96px auto 0; text-align: left; }
         .bio-short { font-family: var(--serif); font-size: clamp(20px, 2.6vw, 24px); line-height: 1.6; color: var(--charcoal); margin-bottom: 20px; text-wrap: pretty; }
         .bio-accent-image img { object-position: center 20%; }
@@ -149,6 +163,7 @@
 
         .pillars-includes { list-style: none; max-width: 760px; margin: 48px auto 0; columns: 2; column-gap: 48px; }
         .pillars-includes li { font-family: var(--sans); font-size: 15px; line-height: 1.6; color: rgba(44, 44, 44, 0.8); padding-left: 10px; position: relative; break-inside: avoid; margin-bottom: 14px; }
+        .pillars-includes li.bonus { font-weight: 600; color: var(--charcoal); }
         .pillars-includes li:nth-child(3) { break-after: column; }
         .pillars-includes li:nth-child(3), .pillars-includes li:last-child { margin-bottom: 0; }
         .pillars-includes li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 4px; height: 4px; border-radius: 50%; background: var(--terracotta); }
@@ -174,8 +189,8 @@
 
         /* Closing band: full-bleed break between Reflections and footer */
         .closing-band { background: var(--charcoal); color: var(--cream); padding: 96px 24px 56px; text-align: center; }
-        .closing-mark { width: 84px; height: 42px; margin: 0 auto 48px; display: block; }
-        .closing-mark circle { fill: none; stroke-width: 2; }
+        .closing-mark { width: 96px; height: auto; margin: 0 auto 48px; display: block; }
+        .closing-mark circle { fill: none; stroke-width: 2.2; }
 .closing-title { font-family: var(--serif); font-size: clamp(30px, 5vw, 44px); font-weight: 600; line-height: 1.15; color: var(--cream); max-width: 700px; margin: 0 auto 32px; text-wrap: balance; }
         .closing-cta { margin-bottom: 80px; }
         .closing-band .cta-note { color: rgba(250, 247, 242, 0.65); }
@@ -195,7 +210,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-            header, .circle-left-svg, .circle-right-svg { animation: none; }
+            header, .circle-left-svg, .circle-right-svg, .pm-circle { animation: none; }
             .venn-logo { animation: none; opacity: 1; }
         }
 
@@ -210,7 +225,8 @@
             .container { padding: 60px 24px 80px; }
             .container--bottom { padding-top: 80px; }
             .services-band { padding: 80px 24px; }
-            header { margin-bottom: 80px; }
+            header { margin-bottom: 36px; }
+            .pillars-mark { width: 112px; margin-bottom: 52px; }
             .pillars-panel { padding: 40px 24px; }
             .proof-strip { grid-template-columns: 1fr; margin-top: 56px; }
             .proof-item { padding: 28px 12px; }
@@ -257,28 +273,21 @@
 
         <!-- Header -->
         <header>
-            <div class="venn-logo">
-                <svg viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <circle class="venn-circle-svg circle-left-svg" cx="35" cy="30" r="28" />
-                    <circle class="venn-circle-svg circle-right-svg" cx="85" cy="30" r="28" />
-                </svg>
-            </div>
             <h1>Scarlett Trillia</h1>
             <div class="tagline">Integrative support for high performers and business leaders</div>
         </header>
 
+        <!-- Three Pillars mark: spirit (top), body (left), mind (right) -->
+        <div class="pillars-mark" aria-hidden="true">
+            <svg viewBox="0 0 140 119" xmlns="http://www.w3.org/2000/svg">
+                <circle class="pm-circle pm-spirit" cx="70" cy="42" r="40" />
+                <circle class="pm-circle pm-body" cx="50" cy="76.6" r="40" />
+                <circle class="pm-circle pm-mind" cx="90" cy="76.6" r="40" />
+            </svg>
+        </div>
+
         <!-- Intro Section -->
         <section class="bio-section">
-
-            <h2 class="intro-lead">Your success starts with you.</h2>
-
-            <p class="intro-feel">Maybe it’s burnout, a health concern, or a quiet sense that you’re not quite on the right path. Maybe you simply want more peace and clarity.</p>
-
-            <div class="intro-fit">
-                <p>If you carry real responsibility and are feeling the weight, <em>this is for you.</em></p>
-                <p>If you’re spiritually curious and want your work, wellbeing, and life purpose to feel more aligned, <em>this is for you.</em></p>
-                <p>If you’ve tried the diets, biohacking, therapy, coaching, and retreats, and it all felt piecemeal, <em>this is for you.</em></p>
-            </div>
 
             <p class="intro-help">I help my clients achieve clarity, focus, and alignment with their life path.</p>
 
@@ -294,6 +303,8 @@
                 <a href="#book" class="cta-button">Let’s Go</a>
                 <p class="cta-note">Experience it in a free 20-minute call. Discuss goals and preview the program.</p>
             </div>
+
+            <h2 class="about-title">About Scarlett</h2>
 
             <div class="proof-strip">
                 <div class="proof-item">
@@ -364,7 +375,7 @@
             <div class="pillars-panel">
                 <div class="pillars-head">
                     <h3 class="pillars-name">The Three Pillars</h3>
-                    <p class="pillars-duration">A private, customized program that draws on Jyotish, Ayurvedic, and Yogic wisdom for an integrative approach to self-knowing and personal optimization. Sessions are held online with me from London, UK, so we can work together wherever you are.</p>
+                    <p class="pillars-duration">A private, customized two-month program that draws on Jyotish, Ayurvedic, and Yogic wisdom for an integrative approach to self-knowing and personal optimization.</p>
                 </div>
 
                 <div class="pillars-grid">
@@ -386,12 +397,12 @@
                 </div>
 
                 <ul class="pillars-includes">
-                    <li>Three private 60-minute sessions over three weeks, beginning with Jyotish to map your path, then Ayurveda and Yoga to build the daily practice around it</li>
+                    <li>Three private 60-minute online sessions over three weeks, beginning with Jyotish to map your path, then Ayurveda and Yoga to build the daily practice around it</li>
                     <li>A collaborative case review with an Ayurvedic Vaidya (traditional Ayurvedic physician)</li>
                     <li>A personalized 40-day practice, designed around your schedule (as little as 15 minutes a day), with written recommendations and resources for daily life</li>
                     <li>Direct access to me on WhatsApp between sessions and throughout your 40 days</li>
                     <li>A final 30-minute review call to refine and integrate what you’ve learned</li>
-                    <li>A bonus one-hour business advisory session, available any time during the program</li>
+                    <li class="bonus">A bonus one-hour business advisory session ($500 value), available any time during the program</li>
                 </ul>
 
                 <div class="pillars-cta">
@@ -454,9 +465,10 @@
 
     <!-- Closing band: clean break before footer -->
     <div class="closing-band">
-        <svg class="closing-mark" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="35" cy="30" r="28" stroke="#FAF7F2" />
-            <circle cx="85" cy="30" r="28" stroke="#E0827B" />
+        <svg class="closing-mark" viewBox="0 0 140 119" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="70" cy="42" r="40" stroke="#E0827B" />
+            <circle cx="50" cy="76.6" r="40" stroke="#7A9B7E" />
+            <circle cx="90" cy="76.6" r="40" stroke="#FAF7F2" />
         </svg>
 
         <h2 class="closing-title">Let’s get started</h2>
