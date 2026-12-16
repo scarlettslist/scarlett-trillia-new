@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Agreement — Scarlett Trillia</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF7F2;
+            --charcoal: #2C2C2C;
+            --terracotta: #B8403A;
+            --sage: #7A9B7E;
+            --sage-dark: #4F6E53;
+            --serif: 'Crimson Text', serif;
+            --sans: 'Space Grotesk', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { font-family: var(--sans); background: var(--cream); color: var(--charcoal); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+        a:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 4px; border-radius: 4px; }
+
+        .wrap { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+
+        .home { display: block; text-align: center; font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--charcoal); text-decoration: none; margin-bottom: 36px; }
+        .mark { display: block; width: 72px; height: auto; margin: 0 auto 40px; overflow: visible; }
+        .mark circle { fill: none; stroke-width: 1.5; }
+
+        h1 { font-family: var(--serif); font-size: clamp(34px, 5.5vw, 50px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; text-align: center; margin-bottom: 20px; text-wrap: balance; }
+        .lede { font-family: var(--serif); font-size: clamp(19px, 2.6vw, 22px); line-height: 1.55; color: rgba(44, 44, 44, 0.75); text-align: center; max-width: 560px; margin: 0 auto 12px; text-wrap: balance; }
+        .updated { font-size: 13px; color: rgba(44, 44, 44, 0.55); text-align: center; margin-bottom: 64px; }
+
+        .clause { padding: 36px 0; border-top: 1px solid rgba(44, 44, 44, 0.12); }
+        .clause:last-of-type { border-bottom: 1px solid rgba(44, 44, 44, 0.12); }
+        .clause h2 { font-family: var(--serif); font-size: 26px; font-weight: 600; line-height: 1.2; margin-bottom: 14px; }
+        .clause p { font-size: 16px; line-height: 1.75; color: rgba(44, 44, 44, 0.88); margin-bottom: 14px; }
+        .clause p:last-child { margin-bottom: 0; }
+        .clause a { color: var(--terracotta); text-decoration: underline; text-underline-offset: 3px; }
+
+        /* Delete this class and its paragraphs as you add the real language */
+        .placeholder { font-style: italic; color: rgba(44, 44, 44, 0.5) !important; padding-left: 16px; border-left: 2px solid rgba(122, 155, 126, 0.5); }
+
+        .part { margin-bottom: 28px; }
+        .part--second { margin-top: 88px; }
+        .part-label { font-family: var(--serif); font-style: italic; font-size: 20px; line-height: 1.2; color: var(--terracotta); margin-bottom: 8px; }
+        .part-title { font-family: var(--serif); font-size: clamp(28px, 4vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; }
+        .waiver p { font-size: 16px; line-height: 1.75; color: rgba(44, 44, 44, 0.88); margin-bottom: 16px; }
+        .bullets { margin: 4px 0 0 0; padding-left: 1.4em; }
+        .bullets li { font-size: 16px; line-height: 1.7; color: rgba(44, 44, 44, 0.88); padding-left: 6px; margin-bottom: 12px; }
+        .bullets li::marker { color: var(--terracotta); }
+        .clause .acks { margin-top: 4px; }
+        .acks { margin: 8px 0 0 0; padding-left: 1.6em; }
+        .acks li { font-size: 16px; line-height: 1.75; color: rgba(44, 44, 44, 0.88); padding-left: 6px; margin-bottom: 16px; }
+        .acks li::marker { color: var(--terracotta); font-weight: 600; }
+        .acceptance { margin-top: 36px; padding: 24px 28px; background: rgba(255, 255, 255, 0.6); border: 1px solid rgba(122, 155, 126, 0.3); border-radius: 12px; }
+        .acceptance p { font-size: 15px; line-height: 1.7; margin: 0; color: var(--charcoal); }
+        .back { display: block; text-align: center; margin-top: 56px; font-size: 14px; color: var(--terracotta); text-decoration: underline; text-underline-offset: 3px; }
+
+        footer { text-align: center; font-size: 12px; color: rgba(44, 44, 44, 0.55); margin-top: 56px; padding-top: 28px; border-top: 1px solid rgba(44, 44, 44, 0.12); }
+
+        @media (max-width: 760px) {
+            .wrap { padding: 48px 20px 72px; }
+            .updated { margin-bottom: 44px; }
+            .clause { padding: 28px 0; }
+        }
+
+        @media print {
+            body { background: #fff; }
+            .home, .mark, .back { display: none; }
+            .wrap { padding: 0; max-width: none; }
+            .clause { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+
+        <a class="home" href="/">Scarlett Trillia</a>
+
+        <svg class="mark" viewBox="0 0 140 119" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="70" cy="42" r="40" stroke="#B8403A" />
+            <circle cx="50" cy="76.6" r="40" stroke="#7A9B7E" />
+            <circle cx="90" cy="76.6" r="40" stroke="#2C2C2C" />
+        </svg>
+
+        <h1>Client Agreement</h1>
+        <p class="lede">The Three Pillars program. Please read this agreement in full. You’ll be asked to accept it at checkout.</p>
+        <p class="updated">Last updated: December 14, 2026</p>
+
+        <div class="part">
+            <p class="part-label">Part one</p>
+            <h2 class="part-title">Coaching agreement</h2>
+        </div>
+
+        <section class="clause">
+            <h2>The parties and the program</h2>
+            <p>This agreement is between Scarlett Trillia (“I,” “me,” or the “Coach”) and the person who accepts this agreement (the “Client”), for the private program called The Three Pillars.</p>
+            <p>The program begins with the first scheduled session and runs about two months: three sessions over three weeks, followed by a personalized 40-day practice and a final review call.</p>
+        </section>
+
+        <section class="clause">
+            <h2>What’s included</h2>
+            <ul class="bullets">
+                <li>Three private 60-minute online sessions over three weeks, beginning with Jyotish to map your path, then Ayurveda and Yoga to build the daily practice around it</li>
+                <li>A collaborative case review with my teacher and supervisor, Justine Lemos, PhD, an Ayurvedic Vaidya (traditional Ayurvedic physician)</li>
+                <li>A personalized 40-day practice, designed around your schedule, with written recommendations and resources for daily life</li>
+                <li>Direct access to me on WhatsApp between sessions and throughout your 40 days</li>
+                <li>A final 30-minute review call to refine and integrate what you’ve learned</li>
+                <li>A bonus one-hour business advisory session, available any time during the program</li>
+            </ul>
+        </section>
+
+        <section class="clause">
+            <h2>Sessions and scheduling</h2>
+            <p>Sessions are held online and booked through a calendar link I provide, subject to reasonable availability.</p>
+            <p>If you need to meet outside the times offered, message me and I will try to find a time that works, at my discretion.</p>
+            <p>Between sessions and throughout your 40-day practice, you can reach me directly on WhatsApp. Please allow up to 72 hours for me to respond.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Fees and payment</h2>
+            <p>The program fee is shown at checkout and is payable in full before your first session. It covers everything listed under What’s included.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Cancellation and refunds</h2>
+            <p>If you cancel before your first session, I will refund your payment in full. Once your first session has taken place, the program fee is non-refundable, because I set aside time for you and begin preparing your personalized work.</p>
+            <p>This does not limit any rights you have under consumer laws where you live that cannot be waived by agreement.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Scope of services</h2>
+            <p>The Three Pillars is consultation and instruction in Jyotish (Vedic astrology), Ayurveda, and Yoga, as described in Part Two of this agreement, together with one bonus business advisory session.</p>
+            <p>The program is designed jointly with you. It may address your overall goals, specific projects, or general conditions in your life or profession, and may include setting priorities, identifying resources, creating action plans, asking clarifying questions, and offering models, examples, and in-the-moment skills training. In the business advisory session, I act as a business advisor and may offer explicit advice and direction.</p>
+            <p>These services are not psychological counseling or therapy. As set out in Part Two, my Ayurvedic and Yogic recommendations are not a substitute for the care of a physician, psychologist, or psychiatrist, and you agree not to modify or suspend any treatment given to you by your healthcare provider based on what you learn in the program.</p>
+            <p>Jyotish consultations and business advisory sessions offer perspective and guidance. They do not replace professional legal, financial, medical, or psychological advice, and the decisions you make remain yours.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Confidentiality and privacy</h2>
+            <p>I will keep all information you share with me strictly confidential, as permitted by law.</p>
+            <p>To support your program, I may share relevant information with my teacher and supervisor, Justine Lemos, PhD, who is also the Ayurvedic Vaidya joining your case review. She is bound by the same confidentiality.</p>
+            <p>How I handle your personal information is described in my <a href="/privacy">Privacy Policy</a>.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Your responsibilities</h2>
+            <p>For our work together to achieve the best result, I ask that you agree to the following:</p>
+            <ol class="acks">
+                <li>Please be on time to all appointments. If you will be late, notify me in advance. If you will miss an appointment, notify me at least 24 hours in advance. Appointments missed without 24 hours’ notice will only be rescheduled at my discretion.</li>
+                <li>Be honest and participate fully. Recognize that sessions are a safe place to look at what you really want, and what it will take to make it happen.</li>
+                <li>Make a commitment to the action plans and practices you create, and do what you have agreed to do.</li>
+                <li>Understand that the power of the coaching relationship can only be granted by you, and commit to making the relationship powerful. If you see that the work is not going as you desire, communicate and take action to return the power to the relationship.</li>
+                <li>Commit to using your sessions, WhatsApp access, and practice as often as will be helpful, and trust my ability to maintain professional boundaries.</li>
+            </ol>
+        </section>
+
+        <section class="clause">
+            <h2>Results and acknowledgment</h2>
+            <p>By accepting this agreement, whether at checkout or by signing it, you confirm that you will follow the requests above and that you understand the services to be provided.</p>
+            <p>I cannot and do not offer any guarantees about the results of this program. Your success depends on your unique skills, circumstances, motivation, follow-through, and perseverance.</p>
+            <p>You and I both acknowledge that this agreement is binding.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Governing law</h2>
+            <p>Your state or country may have additional laws that apply to this agreement. If so, we will review them together on a case-by-case basis.</p>
+        </section>
+
+        <section class="clause">
+            <h2>Changes to this agreement</h2>
+            <p>I may update this agreement from time to time. The version you accept applies to your program.</p>
+        </section>
+
+        <div class="part part--second">
+            <p class="part-label">Part two</p>
+            <h2 class="part-title">Authorization for Ayurvedic and Vedic Astrology Consultation and/or Instruction in Yoga with Scarlett Trillia</h2>
+        </div>
+
+        <section class="waiver">
+            <p>With my acceptance below I give consent for Ayurvedic and Vedic Astrology Consultation and/or Instruction in Yoga with Scarlett Trillia under the supervision of her teacher, Justine Lemos, PhD.</p>
+            <p>Ayurveda is a system of balance that utilizes knowledge of the fundamental energies of the body and of substances in nature to help maintain balance and optimize functioning. I acknowledge that I am seeking consultation of my own choice, without coercion. I acknowledge and affirm the following:</p>
+
+            <ol class="acks">
+                <li>I have been informed that Scarlett Trillia is not a licensed physician or surgeon in California or in any other jurisdiction and is not representing herself as a physician or surgeon but is solely practicing as an Ayurvedic consultant and Yoga Instructor</li>
+                <li>I have been informed that Scarlett Trillia began formally providing Ayurvedic Consultations in 2022, and has received training in this approach in 2018, 2019 &amp; 2022</li>
+                <li>I understand that Ayurvedic and Yogic recommendations are not a substitute for standard medical care.</li>
+                <li>I understand that Ayurvedic and Yogic consultations are not licensed by the State of California.</li>
+                <li>I understand that I will receive lifestyle and dietary recommendations during my consultation, but that these will be based on Ayurvedic theory and are not a substitute for the advice of a physician, psychologist or psychiatrist.</li>
+                <li>I understand that it is not within the scope of this consultation for Scarlett Trillia to assume responsibility for the treatment of specific health problems be they physical, mental, emotional or other. I represent that no claims have been made to me that this consultation is for the treatment of health problems or for the diagnosis, treatment, or cure of any particular health problem.</li>
+                <li>I understand that any herbal food supplements recommended for me are not drugs and do not treat any disease. Any other programs recommended also do not treat any disease or disorder but are alternative approaches which are for the purpose of specifically balancing the doshas, or underlying components of the physiology, for the purpose of creating balance in the physiology and improving overall mental and physical well-being.</li>
+                <li>I will not modify or suspend any treatment program given to me by my physician or healthcare provider based on the recommendations I receive during my consultation.</li>
+                <li>I understand that Vedic astrology (Jyotish) consultation offers perspective and guidance and is not a substitute for professional medical, legal, financial, or psychological advice.</li>
+            </ol>
+
+            <!-- Replaces the printed signature block (name, date, signature lines) for online acceptance -->
+            <div class="acceptance">
+                <p>By checking the box at checkout, I confirm that I have read this authorization and agree to it.</p>
+            </div>
+        </section>
+
+        <a class="back" href="/enroll">Back to enrollment</a>
+
+        <footer>© 2026 Scarlett Trillia. All rights reserved.</footer>
+    </main>
+</body>
+</html>
