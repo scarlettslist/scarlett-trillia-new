@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Begin The Three Pillars — Scarlett Trillia</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF7F2;
+            --charcoal: #2C2C2C;
+            --terracotta: #B8403A;
+            --sage: #7A9B7E;
+            --sage-dark: #4F6E53;
+            --serif: 'Crimson Text', serif;
+            --sans: 'Space Grotesk', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+        body { font-family: var(--sans); background: var(--cream); color: var(--charcoal); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+        a:focus-visible, button:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 4px; border-radius: 4px; }
+
+        .wrap { max-width: 860px; margin: 0 auto; padding: 72px 24px 96px; }
+
+        .home { display: block; text-align: center; font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--charcoal); text-decoration: none; margin-bottom: 36px; }
+        .mark { display: block; width: 96px; height: auto; margin: 0 auto 44px; overflow: visible; }
+        .mark circle { fill: none; stroke-width: 1.5; }
+
+        h1 { font-family: var(--serif); font-size: clamp(38px, 6.5vw, 60px); font-weight: 600; line-height: 1.08; letter-spacing: -0.02em; text-align: center; margin-bottom: 24px; text-wrap: balance; }
+        .lede { font-family: var(--serif); font-size: clamp(20px, 2.8vw, 24px); line-height: 1.55; color: rgba(44, 44, 44, 0.75); text-align: center; max-width: 620px; margin: 0 auto 80px; text-wrap: balance; }
+
+        h2 { font-family: var(--serif); font-size: clamp(28px, 4vw, 38px); font-weight: 600; line-height: 1.15; text-align: center; margin-bottom: 36px; }
+
+        /* What's included */
+        .panel { background: rgba(255, 255, 255, 0.6); border: 1px solid rgba(122, 155, 126, 0.3); border-radius: 12px; padding: 56px 48px 48px; margin-bottom: 96px; }
+        .pillars { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(122, 155, 126, 0.3); border-bottom: 1px solid rgba(122, 155, 126, 0.3); }
+        .pillar { padding: 32px 24px; text-align: center; }
+        .pillar + .pillar { border-left: 1px solid rgba(122, 155, 126, 0.3); }
+        .pillar-domain { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em; color: var(--sage-dark); margin-bottom: 12px; }
+        .pillar-name { font-family: var(--serif); font-size: 30px; font-weight: 600; color: var(--terracotta); line-height: 1.1; margin-bottom: 12px; }
+        .pillar-text { font-size: 15px; line-height: 1.7; color: rgba(44, 44, 44, 0.75); }
+
+        .includes { list-style: none; max-width: 640px; margin: 40px auto 0; }
+        .includes li { position: relative; padding-left: 18px; font-size: 15px; line-height: 1.65; color: rgba(44, 44, 44, 0.85); margin-bottom: 14px; }
+        .includes li:last-child { margin-bottom: 0; }
+        .includes li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: 4px; height: 4px; border-radius: 50%; background: var(--terracotta); }
+        .includes li.bonus { font-weight: 600; color: var(--charcoal); }
+
+        /* Steps */
+        .steps { list-style: none; max-width: 640px; margin: 0 auto 96px; counter-reset: step; }
+        .step { counter-increment: step; display: grid; grid-template-columns: 56px 1fr; gap: 8px 12px; padding: 36px 0; border-top: 1px solid rgba(44, 44, 44, 0.12); }
+        .step:last-child { border-bottom: 1px solid rgba(44, 44, 44, 0.12); }
+        .step::before { content: counter(step); font-family: var(--serif); font-size: 40px; font-weight: 600; line-height: 1; color: var(--terracotta); }
+        .step-title { font-family: var(--serif); font-size: 26px; font-weight: 600; line-height: 1.2; margin-bottom: 8px; }
+        .step-text { font-size: 15px; line-height: 1.7; color: rgba(44, 44, 44, 0.75); margin-bottom: 20px; }
+        .step-text:last-child { margin-bottom: 0; }
+
+        .btn { display: inline-block; font-family: var(--sans); font-size: 14px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; padding: 15px 36px; border-radius: 6px; text-decoration: none; border: 2px solid var(--terracotta); transition: all 0.3s ease; }
+        .btn-solid { color: var(--cream); background: var(--terracotta); }
+        .btn-solid:hover { background: transparent; color: var(--terracotta); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(184, 64, 58, 0.2); }
+        .btn-outline { color: var(--terracotta); background: transparent; }
+        .btn-outline:hover { background: var(--terracotta); color: var(--cream); transform: translateY(-2px); }
+
+        .fine { font-size: 13px; line-height: 1.6; color: rgba(44, 44, 44, 0.6); margin-top: 14px; max-width: 460px; }
+
+        .contact { text-align: center; font-family: var(--serif); font-size: 22px; line-height: 1.5; color: rgba(44, 44, 44, 0.8); margin-bottom: 72px; }
+        .contact a { color: var(--terracotta); text-decoration: underline; text-underline-offset: 3px; }
+
+        footer { text-align: center; font-size: 12px; color: rgba(44, 44, 44, 0.55); padding-top: 28px; border-top: 1px solid rgba(44, 44, 44, 0.12); }
+
+        @media (max-width: 760px) {
+            .wrap { padding: 48px 20px 72px; }
+            .lede { margin-bottom: 56px; }
+            .panel { padding: 36px 22px; margin-bottom: 64px; }
+            .pillars { grid-template-columns: 1fr; }
+            .pillar + .pillar { border-left: none; border-top: 1px solid rgba(122, 155, 126, 0.3); }
+            .steps { margin-bottom: 64px; }
+            .step { grid-template-columns: 40px 1fr; padding: 28px 0; }
+            .step::before { font-size: 32px; }
+            .btn { display: block; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+
+        <a class="home" href="/">Scarlett Trillia</a>
+
+        <svg class="mark" viewBox="0 0 140 119" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="70" cy="42" r="40" stroke="#B8403A" />
+            <circle cx="50" cy="76.6" r="40" stroke="#7A9B7E" />
+            <circle cx="90" cy="76.6" r="40" stroke="#2C2C2C" />
+        </svg>
+
+        <h1>Begin The Three Pillars</h1>
+        <p class="lede">Thank you for choosing to work together. Everything you need to get started is on this page: what’s included, your agreement, and a secure way to pay.</p>
+
+        <section aria-labelledby="included">
+            <div class="panel">
+                <h2 id="included">What’s included</h2>
+
+                <div class="pillars">
+                    <div class="pillar">
+                        <div class="pillar-domain">Spirit</div>
+                        <div class="pillar-name">Jyotish</div>
+                        <p class="pillar-text">Gain clarity on your path, your timing, and the season you’re in, with remedies drawn from your birth chart.</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-domain">Body</div>
+                        <div class="pillar-name">Ayurveda</div>
+                        <p class="pillar-text">Restore your energy and health with lifestyle guidance and remedies matched to your unique constitution and concerns.</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-domain">Mind</div>
+                        <div class="pillar-name">Yoga</div>
+                        <p class="pillar-text">Steady your mind and sharpen your focus through postures, breath, meditation, mantra, and philosophy you can actually keep up.</p>
+                    </div>
+                </div>
+
+                <ul class="includes">
+                    <li>Three private 60-minute online sessions over three weeks, beginning with Jyotish to map your path, then Ayurveda and Yoga to build the daily practice around it</li>
+                    <li>A collaborative case review with an Ayurvedic Vaidya (traditional Ayurvedic physician)</li>
+                    <li>A personalized 40-day practice, designed around your schedule (as little as 15 minutes a day), with written recommendations and resources for daily life</li>
+                    <li>Direct access to me on WhatsApp between sessions and throughout your 40 days</li>
+                    <li>A final 30-minute review call to refine and integrate what you’ve learned</li>
+                    <li class="bonus">A bonus one-hour business advisory session ($500 value), available any time during the program</li>
+                </ul>
+            </div>
+        </section>
+
+        <section aria-labelledby="begin">
+            <h2 id="begin">How to begin</h2>
+
+            <ol class="steps">
+                <li class="step">
+                    <div>
+                        <h3 class="step-title">Read your agreement</h3>
+                        <p class="step-text">Take your time with the terms of our work together. You’ll be asked to accept them at checkout, and I’ll also email you a PDF copy for us both to sign.</p>
+                        <a class="btn btn-outline" href="/agreement" target="_blank" rel="noopener">Read the agreement</a>
+                    </div>
+                </li>
+                <li class="step">
+                    <div>
+                        <h3 class="step-title">Complete your payment</h3>
+                        <p class="step-text">Checkout is secure and handled by Stripe. The program fee is shown there, and you’ll see the payment methods available in your country.</p>
+                        <!-- TODO: replace the href below with your Stripe Payment Link before deploying -->
+                        <a class="btn btn-solid" id="payLink" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">Continue to secure payment</a>
+                        <p class="fine">If you’d like to pay another way, just reply to my email and we’ll sort it out together.</p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div>
+                        <h3 class="step-title">Schedule your first session</h3>
+                        <p class="step-text">Once your payment is confirmed, I’ll reach out to find a time for your first session.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <p class="contact">Questions before you begin? <a href="mailto:scarlettslist@gmail.com">Email me</a>.</p>
+
+        <footer>© 2026 Scarlett Trillia. All rights reserved.</footer>
+    </main>
+</body>
+</html>
