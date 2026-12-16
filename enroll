@@ -154,7 +154,7 @@
                         <h3 class="step-title">Complete your payment</h3>
                         <p class="step-text">Checkout is secure and handled by Stripe. The program fee is shown there, and you’ll see the payment methods available in your country.</p>
                         <!-- TODO: replace the href below with your Stripe Payment Link before deploying -->
-                        <a class="btn btn-solid" id="payLink" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">Continue to secure payment</a>
+                        <a class="btn btn-solid" id="payLink" href="https://buy.stripe.com/28E28sbgL2P33ISfvz2kw00">Continue to secure payment</a>
                         <p class="fine">If you’d like to pay another way, just reply to my email and we’ll sort it out together.</p>
                     </div>
                 </li>
